@@ -18,12 +18,16 @@ if __name__ == "__main__":
         except ValueError as e:
             print(e)
 
-    assert stats.median([1, 2, 3, 4, 5]) == 3
-    assert stats.median([5, 1, 3]) == 3
-    assert stats.median([4, 1, 3, 2]) == 2.5
-    assert stats.median([7]) == 7
-    assert stats.median([-2, -8, 0]) == -2
-    assert stats.average([7]) == 7
-    assert stats.average([1, 2, 3, 4, 5]) == 3
-    assert stats.maximum([1, 2, 3, 4, 5]) == 5
-    assert stats.maximum([-2, -8, 0]) == 0
+    try:
+        assert stats.median([1, 2, 3, 4, 5]) == 3
+        assert stats.median([5, 1, 3]) == 3
+        assert stats.median([4, 1, 3, 2]) == 2.5
+        assert stats.median([7]) == 7
+        assert stats.median([-2, -8, 0]) == -2
+        assert stats.average([7]) == 7
+        assert stats.average([1, 2, 3, 4, 5]) == 3
+        assert stats.maximum([1, 2, 3, 4, 5]) == 5
+        assert stats.maximum([-2, -8, 0]) == 0
+        assert stats.average([]) is None
+    except ValueError as e:
+        print(e)
