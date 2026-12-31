@@ -17,3 +17,9 @@ if __name__ == "__main__":
             print(stats.maximum(num_lst))
         except ValueError as e:
             print(e)
+
+    assert stats.median([1, 2, 3, 4, 5]) == 3
+    assert stats.median([5, 1, 3]) == 3
+    assert stats.median([4, 1, 3, 2]) == 2.5
+    assert stats.median([7]) == 7
+    assert stats.median([-2, -8, 0]) == -2
