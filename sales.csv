@@ -1,0 +1,14 @@
+date,branch,salesperson,product,amount
+2026-12-01,Salmiya,Fatima,Credit Card,250
+2026-12-01,Hawalli,Omar,Personal Loan,1200
+2026-12-02,Salmiya ,Fatima,Savings Account,80
+2026-12-02,Jabriya,Yousef,Credit Card,300
+2026-12-03,Hawalli,Omar,Credit Card,
+2026-12-03,Jabriya,Yousef,Personal Loan,950
+2026-12-04,Salmiya,Noor,Savings Account,N/A
+2026-12-04,Hawalli,Omar,Savings Account,-80
+2026-12-05,,Noor,Credit Card,220
+2026-12-05,Jabriya,Yousef,Credit Card,300
+2026-12-06,Salmiya,Fatima,Personal Loan,1500
+2026-12-06,Hawalli,Layla,Credit Card,275.5
+2026-12-07,Jabriya,Yousef,Savings Account,60

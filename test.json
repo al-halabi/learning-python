@@ -1,0 +1,20 @@
+[
+    {'date': '2026-12-01', 'branch': 'Salmiya', 'salesperson': 'Fatima', 'product': 'Credit Card', 'amount': '250'
+    },
+    {'date': '2026-12-01', 'branch': 'Hawalli', 'salesperson': 'Omar', 'product': 'Personal Loan', 'amount': '1200'
+    },
+    {'date': '2026-12-02', 'branch': 'Salmiya', 'salesperson': 'Fatima', 'product': 'Savings Account', 'amount': '80'
+    },
+    {'date': '2026-12-02', 'branch': 'Jabriya', 'salesperson': 'Yousef', 'product': 'Credit Card', 'amount': '300'
+    },
+    {'date': '2026-12-03', 'branch': 'Jabriya', 'salesperson': 'Yousef', 'product': 'Personal Loan', 'amount': '950'
+    },
+    {'date': '2026-12-05', 'branch': 'Jabriya', 'salesperson': 'Yousef', 'product': 'Credit Card', 'amount': '300'
+    },
+    {'date': '2026-12-06', 'branch': 'Salmiya', 'salesperson': 'Fatima', 'product': 'Personal Loan', 'amount': '1500'
+    },
+    {'date': '2026-12-06', 'branch': 'Hawalli', 'salesperson': 'Layla', 'product': 'Credit Card', 'amount': '275.5'
+    },
+    {'date': '2026-12-07', 'branch': 'Jabriya', 'salesperson': 'Yousef', 'product': 'Savings Account', 'amount': '60'
+    }
+]
